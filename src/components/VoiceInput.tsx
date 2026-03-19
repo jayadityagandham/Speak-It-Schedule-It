@@ -114,13 +114,13 @@ export const VoiceInput: React.FC<VoiceInputProps> = ({
             <Button
               type="button"
               onClick={isListening ? stopListening : startListening}
-              className={`absolute right-2 top-2 h-12 w-12 rounded-xl transition-all duration-300 ${
+              className={`absolute right-3 top-1/2 -translate-y-1/2 h-10 w-10 rounded-xl transition-all duration-300 ${
                 isListening 
                   ? 'bg-gradient-to-r from-red-500 to-red-600 hover:from-red-600 hover:to-red-700 animate-pulse shadow-lg shadow-red-500/25' 
                   : 'bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 shadow-lg shadow-blue-500/25'
               }`}
             >
-              {isListening ? <MicOff className="h-5 w-5" /> : <Mic className="h-5 w-5" />}
+              {isListening ? <MicOff className="h-4 w-4" /> : <Mic className="h-4 w-4" />}
             </Button>
           </div>
           
@@ -136,7 +136,7 @@ export const VoiceInput: React.FC<VoiceInputProps> = ({
                   onChange={(e) => setDueDate(e.target.value)}
                   className="py-3 px-4 border-0 bg-white/70 backdrop-blur-sm shadow-lg rounded-xl focus:ring-2 focus:ring-blue-500/50 focus:bg-white transition-all duration-300"
                 />
-                <Calendar className="absolute right-3 top-3 h-5 w-5 text-gray-400" />
+                {/* <Calendar className="absolute right-3 top-3 h-5 w-5 text-gray-400" /> */}
               </div>
             </div>
             <Button 
